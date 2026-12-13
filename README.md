@@ -1,22 +1,22 @@
-# 🎧 Ma Playlist Découverte du Jour (11/12/2026)
+# 🎧 Ma Playlist Découverte du Jour (13/12/2026)
 
 15 morceaux piochés automatiquement chaque matin dans les tendances France :
 
-1. **[Essayer De Ne Pas Chanter et Danser Challenge!!!! 🤫⛔](https://music.youtube.com/watch?v=1p2kmyx56mE)** — *TopVideos: France*
-2. **[Hey](https://music.youtube.com/watch?v=CAo5HM1cYQk)** — *Julio Iglesias*
-3. **[La vie en rose](https://music.youtube.com/watch?v=6A_lOwSnS8c)** — *Zaz*
-4. **[Mini World](https://music.youtube.com/watch?v=suRElMxSzMU)** — *Indila*
-5. **[Ramenez la coupe à la maison](https://music.youtube.com/watch?v=RHb5LKnnxLg)** — *Vegedream*
-6. **[Corazón](https://music.youtube.com/watch?v=4TjwUrtHpQA)** — *GIMS*
-7. **[Lovers And Friends (feat. Usher & Ludacris)](https://music.youtube.com/watch?v=ADUVr6doqt8)** — *Lil Jon & The East Side Boyz*
-8. **[Lady (Hear Me Tonight)](https://music.youtube.com/watch?v=MR3uP7IYz44)** — *Modjo*
-9. **[ESSAYER DE NE PAS CHANTER!!!!!! CHANSON FRANCAISE 2022](https://music.youtube.com/watch?v=6lpLKTZ475E)** — *TopVideos: France*
-10. **[My Way (2008 Remastered)](https://music.youtube.com/watch?v=qQzdAsjWGPg)** — *Frank Sinatra*
-11. **[Alors on danse (Radio Edit)](https://music.youtube.com/watch?v=SXoQHp2cQQc)** — *Stromae*
-12. **[Sex Model](https://music.youtube.com/watch?v=dhMfHW-8CP0)** — *PLK, Theodora*
-13. **[Résiste (Remasterisé en 2004)](https://music.youtube.com/watch?v=z19IdSD4E-E)** — *France Gall*
-14. **[Ma jolie](https://music.youtube.com/watch?v=R6QF54ZjOfs)** — *JUL*
-15. **[Les ailes](https://music.youtube.com/watch?v=DhYI9LLxriU)** — *Khaled*
+1. **[Full Mix Bonus : Génération 80 (Album Complet)](https://music.youtube.com/watch?v=rXcVvxseBlo)** — *Génération 80*
+2. **[String Quartet No. 20 in D Major, K. 499 “Hoffmeister”: I. Allegretto](https://music.youtube.com/watch?v=hVOSuHekIVs)** — *Warsaw String Masters, Wolfgang Amadeus Mozart*
+3. **[Papaoutai (Afro Soul) (Afro House Remix Edit)](https://music.youtube.com/watch?v=fbin7YW2Sl4)** — *Youssou Makeba*
+4. **[A.W.A](https://music.youtube.com/watch?v=pr2jXZBmgjo)** — *Lacrim, French Montana*
+5. **[Pavane Op.50](https://music.youtube.com/watch?v=ZY1vu1YMFTo)** — *Pairs France Royal Philharmonic Orchestra*
+6. **[Copines](https://music.youtube.com/watch?v=aykb9pGfTR4)** — *Aya Nakamura*
+7. **[Piano Sonata No. 16 in C Major, K. 545 “Sonata Facile”: III. Rondo – Allegretto](https://music.youtube.com/watch?v=4-5QCKGrFBw)** — *Krakow String Project, Wolfgang Amadeus Mozart*
+8. **[French bachata](https://music.youtube.com/watch?v=xp5YbxL3wfg)** — *Wahyné*
+9. **[Jerusalema (feat. Nomcebo Zikode)](https://music.youtube.com/watch?v=sHatfoYEQo0)** — *Master KG*
+10. **[Je te laisserai des mots](https://music.youtube.com/watch?v=mcdO9UP0hp8)** — *Patrick Watson*
+11. **[Essayer De Ne Pas Chanter et Danser Challenge!!!! 🤫⛔](https://music.youtube.com/watch?v=1p2kmyx56mE)** — *TopVideos: France*
+12. **[NINAO](https://music.youtube.com/watch?v=KJtOTXqaW9w)** — *GIMS*
+13. **[T'en Va pas](https://music.youtube.com/watch?v=jkWbDULlZew)** — *50 Tubes Du Top*
+14. **[Briller (Golden - version française)](https://music.youtube.com/watch?v=WuT1uUtM0mk)** — *HUNTR/X, Alexiane Broque, Jeanne Jérosme, Clotilde Verry*
+15. **[Les Champs-Elysées](https://music.youtube.com/watch?v=pvgjEdnTgXA)** — *Joe Dassin*
 
 ---
 *Mis à jour automatiquement chaque jour via GitHub Actions 🤖*
