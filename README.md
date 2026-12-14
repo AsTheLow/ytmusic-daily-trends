@@ -1,22 +1,22 @@
-# 🎧 Ma Playlist Découverte du Jour (13/12/2026)
+# 🎧 Ma Playlist Découverte du Jour (14/12/2026)
 
 15 morceaux piochés automatiquement chaque matin dans les tendances France :
 
-1. **[Full Mix Bonus : Génération 80 (Album Complet)](https://music.youtube.com/watch?v=rXcVvxseBlo)** — *Génération 80*
-2. **[String Quartet No. 20 in D Major, K. 499 “Hoffmeister”: I. Allegretto](https://music.youtube.com/watch?v=hVOSuHekIVs)** — *Warsaw String Masters, Wolfgang Amadeus Mozart*
-3. **[Papaoutai (Afro Soul) (Afro House Remix Edit)](https://music.youtube.com/watch?v=fbin7YW2Sl4)** — *Youssou Makeba*
-4. **[A.W.A](https://music.youtube.com/watch?v=pr2jXZBmgjo)** — *Lacrim, French Montana*
-5. **[Pavane Op.50](https://music.youtube.com/watch?v=ZY1vu1YMFTo)** — *Pairs France Royal Philharmonic Orchestra*
-6. **[Copines](https://music.youtube.com/watch?v=aykb9pGfTR4)** — *Aya Nakamura*
-7. **[Piano Sonata No. 16 in C Major, K. 545 “Sonata Facile”: III. Rondo – Allegretto](https://music.youtube.com/watch?v=4-5QCKGrFBw)** — *Krakow String Project, Wolfgang Amadeus Mozart*
-8. **[French bachata](https://music.youtube.com/watch?v=xp5YbxL3wfg)** — *Wahyné*
-9. **[Jerusalema (feat. Nomcebo Zikode)](https://music.youtube.com/watch?v=sHatfoYEQo0)** — *Master KG*
-10. **[Je te laisserai des mots](https://music.youtube.com/watch?v=mcdO9UP0hp8)** — *Patrick Watson*
-11. **[Essayer De Ne Pas Chanter et Danser Challenge!!!! 🤫⛔](https://music.youtube.com/watch?v=1p2kmyx56mE)** — *TopVideos: France*
-12. **[NINAO](https://music.youtube.com/watch?v=KJtOTXqaW9w)** — *GIMS*
-13. **[T'en Va pas](https://music.youtube.com/watch?v=jkWbDULlZew)** — *50 Tubes Du Top*
-14. **[Briller (Golden - version française)](https://music.youtube.com/watch?v=WuT1uUtM0mk)** — *HUNTR/X, Alexiane Broque, Jeanne Jérosme, Clotilde Verry*
-15. **[Les Champs-Elysées](https://music.youtube.com/watch?v=pvgjEdnTgXA)** — *Joe Dassin*
+1. **[Générique TOP 50 (Synthwave Remix)](https://music.youtube.com/watch?v=gkfiE_wAY1g)** — *Santini*
+2. **[ESSAYER DE NE PAS CHANTER!!!!!! CHANSON FRANCAISE 2022](https://music.youtube.com/watch?v=6lpLKTZ475E)** — *TopVideos: France*
+3. **[Paro](https://music.youtube.com/watch?v=7eipcxsHr7M)** — *Nej*
+4. **[Briller (Golden - version française)](https://music.youtube.com/watch?v=WuT1uUtM0mk)** — *HUNTR/X, Alexiane Broque, Jeanne Jérosme, Clotilde Verry*
+5. **[A.W.A](https://music.youtube.com/watch?v=pr2jXZBmgjo)** — *Lacrim, French Montana*
+6. **[T'en Va pas](https://music.youtube.com/watch?v=jkWbDULlZew)** — *50 Tubes Du Top*
+7. **[LES HITS DE 2017 EN FRANCE](https://music.youtube.com/watch?v=L9W5bmhCvJM)** — *AnaCharts*
+8. **[Générique Top 50 (feat. P. Lion)](https://music.youtube.com/watch?v=R60bVh6Wj-A)** — *Anders Enger Jensen*
+9. **[Ainsi bas la vida](https://music.youtube.com/watch?v=rBR1nwYIFck)** — *Indila*
+10. **[To France](https://music.youtube.com/watch?v=KrFD02bOJ3g)** — *Mike Oldfield*
+11. **[VVS](https://music.youtube.com/watch?v=4KFIweKJFkg)** — *Ninho*
+12. **[Ramenez la coupe à la maison](https://music.youtube.com/watch?v=RHb5LKnnxLg)** — *Vegedream*
+13. **[Copines](https://music.youtube.com/watch?v=aykb9pGfTR4)** — *Aya Nakamura*
+14. **[Juke Box (Young Pulse Remix)](https://music.youtube.com/watch?v=k_FBhxNBazg)** — *Françoise Hardy, Funky French League*
+15. **[Suzette](https://music.youtube.com/watch?v=3VsP5PCW8nk)** — *50 Tubes Au Top*
 
 ---
 *Mis à jour automatiquement chaque jour via GitHub Actions 🤖*
