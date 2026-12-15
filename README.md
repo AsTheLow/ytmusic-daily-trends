@@ -1,22 +1,22 @@
-# 🎧 Ma Playlist Découverte du Jour (14/12/2026)
+# 🎧 Ma Playlist Découverte du Jour (15/12/2026)
 
 15 morceaux piochés automatiquement chaque matin dans les tendances France :
 
-1. **[Générique TOP 50 (Synthwave Remix)](https://music.youtube.com/watch?v=gkfiE_wAY1g)** — *Santini*
-2. **[ESSAYER DE NE PAS CHANTER!!!!!! CHANSON FRANCAISE 2022](https://music.youtube.com/watch?v=6lpLKTZ475E)** — *TopVideos: France*
-3. **[Paro](https://music.youtube.com/watch?v=7eipcxsHr7M)** — *Nej*
-4. **[Briller (Golden - version française)](https://music.youtube.com/watch?v=WuT1uUtM0mk)** — *HUNTR/X, Alexiane Broque, Jeanne Jérosme, Clotilde Verry*
-5. **[A.W.A](https://music.youtube.com/watch?v=pr2jXZBmgjo)** — *Lacrim, French Montana*
-6. **[T'en Va pas](https://music.youtube.com/watch?v=jkWbDULlZew)** — *50 Tubes Du Top*
-7. **[LES HITS DE 2017 EN FRANCE](https://music.youtube.com/watch?v=L9W5bmhCvJM)** — *AnaCharts*
-8. **[Générique Top 50 (feat. P. Lion)](https://music.youtube.com/watch?v=R60bVh6Wj-A)** — *Anders Enger Jensen*
-9. **[Ainsi bas la vida](https://music.youtube.com/watch?v=rBR1nwYIFck)** — *Indila*
-10. **[To France](https://music.youtube.com/watch?v=KrFD02bOJ3g)** — *Mike Oldfield*
-11. **[VVS](https://music.youtube.com/watch?v=4KFIweKJFkg)** — *Ninho*
-12. **[Ramenez la coupe à la maison](https://music.youtube.com/watch?v=RHb5LKnnxLg)** — *Vegedream*
-13. **[Copines](https://music.youtube.com/watch?v=aykb9pGfTR4)** — *Aya Nakamura*
-14. **[Juke Box (Young Pulse Remix)](https://music.youtube.com/watch?v=k_FBhxNBazg)** — *Françoise Hardy, Funky French League*
-15. **[Suzette](https://music.youtube.com/watch?v=3VsP5PCW8nk)** — *50 Tubes Au Top*
+1. **[Champagne](https://music.youtube.com/watch?v=hcNyYyvUw7Q)** — *Suzane*
+2. **[Au Bout De La Nuit](https://music.youtube.com/watch?v=NqWLxhFy2Y0)** — *Hamza*
+3. **[Hey](https://music.youtube.com/watch?v=CAo5HM1cYQk)** — *Julio Iglesias*
+4. **[My Way (2008 Remastered)](https://music.youtube.com/watch?v=qQzdAsjWGPg)** — *Frank Sinatra*
+5. **[Résiste (Remasterisé en 2004)](https://music.youtube.com/watch?v=z19IdSD4E-E)** — *France Gall*
+6. **[Tourner Dans Le Vide](https://music.youtube.com/watch?v=ONlMB2oGWwE)** — *Indila*
+7. **[Corazón](https://music.youtube.com/watch?v=4TjwUrtHpQA)** — *GIMS*
+8. **[Streets of New York](https://music.youtube.com/watch?v=MwKNcSRSUnw)** — *The Wolfe Tones*
+9. **[Full Mix Bonus : Génération 80 (Album Complet)](https://music.youtube.com/watch?v=rXcVvxseBlo)** — *Génération 80*
+10. **[Où aller](https://music.youtube.com/watch?v=Rfhcng7Ux-A)** — *GIMS*
+11. **[Mayday](https://music.youtube.com/watch?v=rQjzIXS2oFc)** — *Fally Ipupa*
+12. **[Copines](https://music.youtube.com/watch?v=aykb9pGfTR4)** — *Aya Nakamura*
+13. **[Sur ma route](https://music.youtube.com/watch?v=U-Z_bZS8t3M)** — *Black M*
+14. **[SPA](https://music.youtube.com/watch?v=Zm9RJff5fjw)** — *GIMS, Theodora*
+15. **[La vie en rose](https://music.youtube.com/watch?v=6A_lOwSnS8c)** — *Zaz*
 
 ---
 *Mis à jour automatiquement chaque jour via GitHub Actions 🤖*
