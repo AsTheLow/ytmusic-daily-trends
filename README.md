@@ -1,22 +1,22 @@
-# 🎧 Ma Playlist Découverte du Jour (18/12/2026)
+# 🎧 Ma Playlist Découverte du Jour (19/12/2026)
 
 15 morceaux piochés automatiquement chaque matin dans les tendances France :
 
-1. **[LES HITS DE 2017 EN FRANCE](https://music.youtube.com/watch?v=L9W5bmhCvJM)** — *AnaCharts*
-2. **[Ramenez la coupe à la maison](https://music.youtube.com/watch?v=RHb5LKnnxLg)** — *Vegedream*
-3. **[Copines](https://music.youtube.com/watch?v=aykb9pGfTR4)** — *Aya Nakamura*
-4. **[Bécane - A COLORS SHOW](https://music.youtube.com/watch?v=J_oY3ND6u3Q)** — *Yamê, COLORS*
-5. **[Hiya Hiya (feat. Pitbull)](https://music.youtube.com/watch?v=3G2WEA66CIs)** — *Khaled*
-6. **[Corazón](https://music.youtube.com/watch?v=4TjwUrtHpQA)** — *GIMS*
-7. **[Dernière danse](https://music.youtube.com/watch?v=cKE4wJMcAkc)** — *Indila*
-8. **[BTS | FIFA World Cup 2026™ Final Halftime Show | Full Performance](https://music.youtube.com/watch?v=E3nWu1VgRJU)** — *FIFA*
-9. **[Top 100 Hits Pop-2026-pop songs frensh -Billboard-top 100](https://music.youtube.com/watch?v=8gA-TpEg108)** — *ELIE.D*
-10. **[Streets of New York](https://music.youtube.com/watch?v=MwKNcSRSUnw)** — *The Wolfe Tones*
-11. **[Around the World (La La La La La)](https://music.youtube.com/watch?v=pSVbF6DGH9U)** — *A Touch of Class*
-12. **[91's](https://music.youtube.com/watch?v=uTd-viQd8gI)** — *PNL*
-13. **[Où aller](https://music.youtube.com/watch?v=Rfhcng7Ux-A)** — *GIMS*
-14. **[Alors on danse (Radio Edit)](https://music.youtube.com/watch?v=SXoQHp2cQQc)** — *Stromae*
-15. **[Lady (Hear Me Tonight)](https://music.youtube.com/watch?v=MR3uP7IYz44)** — *Modjo*
+1. **[Tourner Dans Le Vide](https://music.youtube.com/watch?v=ONlMB2oGWwE)** — *Indila*
+2. **[Around the World (La La La La La)](https://music.youtube.com/watch?v=pSVbF6DGH9U)** — *A Touch of Class*
+3. **[Corazón](https://music.youtube.com/watch?v=4TjwUrtHpQA)** — *GIMS*
+4. **[Champagne](https://music.youtube.com/watch?v=hcNyYyvUw7Q)** — *Suzane*
+5. **[back to friends](https://music.youtube.com/watch?v=c-8abSPAPOU)** — *sombr*
+6. **[Ma jolie](https://music.youtube.com/watch?v=R6QF54ZjOfs)** — *JUL*
+7. **[La vie en rose](https://music.youtube.com/watch?v=6A_lOwSnS8c)** — *Zaz*
+8. **[Les passants](https://music.youtube.com/watch?v=GBUWZeItAOM)** — *Zaz*
+9. **[Sur ma route](https://music.youtube.com/watch?v=U-Z_bZS8t3M)** — *Black M*
+10. **[Nashe Si Chadh Gayi (From "Befikre")](https://music.youtube.com/watch?v=ZI3R0Gn5sa8)** — *Vishal and Sheykhar, Arijit Singh*
+11. **[bloodstream](https://music.youtube.com/watch?v=CLSuAhT71yU)** — *Alyssa Grace*
+12. **[Emmène Moi](https://music.youtube.com/watch?v=O4rAdx957zU)** — *Calema*
+13. **[Ne partez pas sans moi (Grand prix de L'Eurovision 1988)](https://music.youtube.com/watch?v=fc15NK89NjI)** — *Céline Dion*
+14. **[Résiste (Remasterisé en 2004)](https://music.youtube.com/watch?v=z19IdSD4E-E)** — *France Gall*
+15. **[goosebumps](https://music.youtube.com/watch?v=9mahKFNuHqM)** — *Travis Scott*
 
 ---
 *Mis à jour automatiquement chaque jour via GitHub Actions 🤖*
