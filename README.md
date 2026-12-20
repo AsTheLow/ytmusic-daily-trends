@@ -1,22 +1,22 @@
-# 🎧 Ma Playlist Découverte du Jour (19/12/2026)
+# 🎧 Ma Playlist Découverte du Jour (20/12/2026)
 
 15 morceaux piochés automatiquement chaque matin dans les tendances France :
 
-1. **[Tourner Dans Le Vide](https://music.youtube.com/watch?v=ONlMB2oGWwE)** — *Indila*
-2. **[Around the World (La La La La La)](https://music.youtube.com/watch?v=pSVbF6DGH9U)** — *A Touch of Class*
-3. **[Corazón](https://music.youtube.com/watch?v=4TjwUrtHpQA)** — *GIMS*
-4. **[Champagne](https://music.youtube.com/watch?v=hcNyYyvUw7Q)** — *Suzane*
-5. **[back to friends](https://music.youtube.com/watch?v=c-8abSPAPOU)** — *sombr*
-6. **[Ma jolie](https://music.youtube.com/watch?v=R6QF54ZjOfs)** — *JUL*
-7. **[La vie en rose](https://music.youtube.com/watch?v=6A_lOwSnS8c)** — *Zaz*
-8. **[Les passants](https://music.youtube.com/watch?v=GBUWZeItAOM)** — *Zaz*
-9. **[Sur ma route](https://music.youtube.com/watch?v=U-Z_bZS8t3M)** — *Black M*
-10. **[Nashe Si Chadh Gayi (From "Befikre")](https://music.youtube.com/watch?v=ZI3R0Gn5sa8)** — *Vishal and Sheykhar, Arijit Singh*
-11. **[bloodstream](https://music.youtube.com/watch?v=CLSuAhT71yU)** — *Alyssa Grace*
-12. **[Emmène Moi](https://music.youtube.com/watch?v=O4rAdx957zU)** — *Calema*
-13. **[Ne partez pas sans moi (Grand prix de L'Eurovision 1988)](https://music.youtube.com/watch?v=fc15NK89NjI)** — *Céline Dion*
-14. **[Résiste (Remasterisé en 2004)](https://music.youtube.com/watch?v=z19IdSD4E-E)** — *France Gall*
-15. **[goosebumps](https://music.youtube.com/watch?v=9mahKFNuHqM)** — *Travis Scott*
+1. **[PILLOWTALK](https://music.youtube.com/watch?v=fSKtPBRV1gE)** — *ZAYN*
+2. **[Full Mix Bonus : Génération 80 (Album Complet)](https://music.youtube.com/watch?v=rXcVvxseBlo)** — *Génération 80*
+3. **[ESSAYER DE NE PAS CHANTER!!!!!! CHANSON FRANCAISE 2022](https://music.youtube.com/watch?v=6lpLKTZ475E)** — *TopVideos: France*
+4. **[Hey](https://music.youtube.com/watch?v=CAo5HM1cYQk)** — *Julio Iglesias*
+5. **[Djadja](https://music.youtube.com/watch?v=9d5_eWVecaM)** — *Aya Nakamura*
+6. **[LES HITS DE 2017 EN FRANCE](https://music.youtube.com/watch?v=L9W5bmhCvJM)** — *AnaCharts*
+7. **[Ce monde](https://music.youtube.com/watch?v=ysYpUYH2Ftk)** — *Lou Deleuze*
+8. **[Haut niveau](https://music.youtube.com/watch?v=f9C19e7JK2g)** — *Aya Nakamura*
+9. **[Ma diva](https://music.youtube.com/watch?v=QuIcINJ18d4)** — *Fally Ipupa, SDM*
+10. **[Copines](https://music.youtube.com/watch?v=aykb9pGfTR4)** — *Aya Nakamura*
+11. **[SPA](https://music.youtube.com/watch?v=Zm9RJff5fjw)** — *GIMS, Theodora*
+12. **[back to friends](https://music.youtube.com/watch?v=c-8abSPAPOU)** — *sombr*
+13. **[Tourner Dans Le Vide](https://music.youtube.com/watch?v=ONlMB2oGWwE)** — *Indila*
+14. **[Love Is Blue](https://music.youtube.com/watch?v=Y_tPE3o5NWk)** — *Paul Mauriat*
+15. **[bloodstream](https://music.youtube.com/watch?v=CLSuAhT71yU)** — *Alyssa Grace*
 
 ---
 *Mis à jour automatiquement chaque jour via GitHub Actions 🤖*
