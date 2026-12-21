@@ -2,21 +2,21 @@
 
 15 morceaux piochés automatiquement chaque matin dans les tendances France :
 
-1. **[Tourner Dans Le Vide](https://music.youtube.com/watch?v=ONlMB2oGWwE)** — *Indila*
-2. **[Copines](https://music.youtube.com/watch?v=aykb9pGfTR4)** — *Aya Nakamura*
-3. **[D'amour ou d'amitié](https://music.youtube.com/watch?v=VNMqtz5AZkQ)** — *Céline Dion*
-4. **[Les passants](https://music.youtube.com/watch?v=GBUWZeItAOM)** — *Zaz*
-5. **[Mini World](https://music.youtube.com/watch?v=suRElMxSzMU)** — *Indila*
-6. **[Essayer De Ne Pas Chanter et Danser Challenge!!!! 🤫⛔](https://music.youtube.com/watch?v=1p2kmyx56mE)** — *TopVideos: France*
-7. **[Best Mistake (feat. Big Sean)](https://music.youtube.com/watch?v=6H6dRxGT_ww)** — *Ariana Grande*
-8. **[La vie en rose](https://music.youtube.com/watch?v=6A_lOwSnS8c)** — *Zaz*
-9. **[Love Is Blue](https://music.youtube.com/watch?v=Y_tPE3o5NWk)** — *Paul Mauriat*
-10. **[Ne partez pas sans moi (Grand prix de L'Eurovision 1988)](https://music.youtube.com/watch?v=fc15NK89NjI)** — *Céline Dion*
-11. **[91's](https://music.youtube.com/watch?v=uTd-viQd8gI)** — *PNL*
-12. **[Lady (Hear Me Tonight)](https://music.youtube.com/watch?v=MR3uP7IYz44)** — *Modjo*
-13. **[BTS | FIFA World Cup 2026™ Final Halftime Show | Full Performance](https://music.youtube.com/watch?v=E3nWu1VgRJU)** — *FIFA*
-14. **[LES HITS DE 2017 EN FRANCE](https://music.youtube.com/watch?v=L9W5bmhCvJM)** — *AnaCharts*
-15. **[Ramenez la coupe à la maison](https://music.youtube.com/watch?v=RHb5LKnnxLg)** — *Vegedream*
+1. **[Essayer De Ne Pas Chanter et Danser Challenge!!!! 🤫⛔](https://music.youtube.com/watch?v=1p2kmyx56mE)** — *TopVideos: France*
+2. **[Love Is Blue](https://music.youtube.com/watch?v=Y_tPE3o5NWk)** — *Paul Mauriat*
+3. **[Move](https://music.youtube.com/watch?v=j1QrD9-S4sU)** — *Adam Port, Stryv, Keinemusik, Orso*
+4. **[melodrama](https://music.youtube.com/watch?v=O2tKlnfrLkY)** — *disiz, Theodora*
+5. **[D'amour ou d'amitié](https://music.youtube.com/watch?v=VNMqtz5AZkQ)** — *Céline Dion*
+6. **[Je veux](https://music.youtube.com/watch?v=Z7cuTnbF-2c)** — *Zaz*
+7. **[Tout donner (Pilule violette)](https://music.youtube.com/watch?v=9xKFWgkVQZw)** — *GIMS*
+8. **[Seknet Marseille](https://music.youtube.com/watch?v=p7UQojvWTZE)** — *Soolking*
+9. **[Full Mix Bonus : Génération 80 (Album Complet)](https://music.youtube.com/watch?v=rXcVvxseBlo)** — *Génération 80*
+10. **[D'amour ou d'amitié](https://music.youtube.com/watch?v=VNMqtz5AZkQ)** — *Céline Dion*
+11. **[Ma jolie](https://music.youtube.com/watch?v=R6QF54ZjOfs)** — *JUL*
+12. **[Mini World](https://music.youtube.com/watch?v=suRElMxSzMU)** — *Indila*
+13. **[IRIS OUT](https://music.youtube.com/watch?v=Cb0JZhdmjtg)** — *Kenshi Yonezu*
+14. **[Full Mix Bonus : Nostalgie 80 (Album Complet)](https://music.youtube.com/watch?v=U7Z8Z0DvS2c)** — *Nostalgie 80*
+15. **[Internet Girl](https://music.youtube.com/watch?v=Mxp_q_RBCXE)** — *KATSEYE*
 
 ---
 *Mis à jour automatiquement chaque jour via GitHub Actions 🤖*
