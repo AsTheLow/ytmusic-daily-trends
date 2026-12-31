@@ -2,21 +2,21 @@
 
 15 morceaux piochés automatiquement chaque matin dans les tendances France :
 
-1. **[Best Mistake (feat. Big Sean)](https://music.youtube.com/watch?v=6H6dRxGT_ww)** — *Ariana Grande*
+1. **[Love Story](https://music.youtube.com/watch?v=4TIGwaBHuzg)** — *Indila*
 2. **[Dernière danse](https://music.youtube.com/watch?v=cKE4wJMcAkc)** — *Indila*
-3. **[Confidence pour confidence (Version originale 1981)](https://music.youtube.com/watch?v=juvraA6VD3w)** — *Jean Schultheis*
-4. **[SPA](https://music.youtube.com/watch?v=Zm9RJff5fjw)** — *GIMS, Theodora*
-5. **[Les ailes](https://music.youtube.com/watch?v=DhYI9LLxriU)** — *Khaled*
-6. **[My Way (2008 Remastered)](https://music.youtube.com/watch?v=qQzdAsjWGPg)** — *Frank Sinatra*
-7. **[Mini World](https://music.youtube.com/watch?v=suRElMxSzMU)** — *Indila*
+3. **[ESSAYER DE NE PAS CHANTER!!!!!! CHANSON FRANCAISE 2022](https://music.youtube.com/watch?v=6lpLKTZ475E)** — *TopVideos: France*
+4. **[Marseille City](https://music.youtube.com/watch?v=NccmcKe2w-8)** — *Naps*
+5. **[Briller (Golden - version française)](https://music.youtube.com/watch?v=WuT1uUtM0mk)** — *HUNTR/X, Alexiane Broque, Jeanne Jérosme, Clotilde Verry*
+6. **[Ramenez la coupe à la maison](https://music.youtube.com/watch?v=RHb5LKnnxLg)** — *Vegedream*
+7. **[Désolé](https://music.youtube.com/watch?v=Wv6I6okZgVc)** — *Sexion d'Assaut*
 8. **[Full Mix Bonus : Nostalgie 80 (Album Complet)](https://music.youtube.com/watch?v=U7Z8Z0DvS2c)** — *Nostalgie 80*
-9. **[Ε. Signaler](https://music.youtube.com/watch?v=95ukTqZp01I)** — *Damso*
-10. **[Full Mix Bonus : Génération 80 (Album Complet)](https://music.youtube.com/watch?v=rXcVvxseBlo)** — *Génération 80*
-11. **[Mayday](https://music.youtube.com/watch?v=rQjzIXS2oFc)** — *Fally Ipupa*
-12. **[I Just Might](https://music.youtube.com/watch?v=luotSpkyCVU)** — *Bruno Mars*
-13. **[Haut niveau](https://music.youtube.com/watch?v=f9C19e7JK2g)** — *Aya Nakamura*
-14. **[Les passants](https://music.youtube.com/watch?v=GBUWZeItAOM)** — *Zaz*
-15. **[Mon amour](https://music.youtube.com/watch?v=VCzc5C6Gu5M)** — *Slimane*
+9. **[Sur ma route](https://music.youtube.com/watch?v=U-Z_bZS8t3M)** — *Black M*
+10. **[Lovers And Friends (feat. Usher & Ludacris)](https://music.youtube.com/watch?v=ADUVr6doqt8)** — *Lil Jon & The East Side Boyz*
+11. **[La vaguelette](https://music.youtube.com/watch?v=lm3t3myPspk)** — *HOYO-MiX, Cécilia Cara*
+12. **[Paro](https://music.youtube.com/watch?v=7eipcxsHr7M)** — *Nej*
+13. **[Free Man in Paris](https://music.youtube.com/watch?v=xW_IS-DPZ1E)** — *Joni Mitchell*
+14. **[Hiya Hiya (feat. Pitbull)](https://music.youtube.com/watch?v=3G2WEA66CIs)** — *Khaled*
+15. **[Ce monde](https://music.youtube.com/watch?v=ysYpUYH2Ftk)** — *Lou Deleuze*
 
 ---
 *Mis à jour automatiquement chaque jour via GitHub Actions 🤖*
