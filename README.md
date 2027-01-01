@@ -2,21 +2,21 @@
 
 15 morceaux piochés automatiquement chaque matin dans les tendances France :
 
-1. **[SPA](https://music.youtube.com/watch?v=Zm9RJff5fjw)** — *GIMS, Theodora*
-2. **[Titanium (feat. Sia)](https://music.youtube.com/watch?v=LRPGqNeav_M)** — *David Guetta*
-3. **[Louis](https://music.youtube.com/watch?v=6CeoM5e40yM)** — *Barbara Pravi*
-4. **[Corazón](https://music.youtube.com/watch?v=4TjwUrtHpQA)** — *GIMS*
-5. **[NINAO](https://music.youtube.com/watch?v=KJtOTXqaW9w)** — *GIMS*
-6. **[Emmène Moi](https://music.youtube.com/watch?v=O4rAdx957zU)** — *Calema*
-7. **[Mini World](https://music.youtube.com/watch?v=suRElMxSzMU)** — *Indila*
-8. **[Sur ma route](https://music.youtube.com/watch?v=U-Z_bZS8t3M)** — *Black M*
-9. **[BTS | FIFA World Cup 2026™ Final Halftime Show | Full Performance](https://music.youtube.com/watch?v=E3nWu1VgRJU)** — *FIFA*
+1. **[Foule sentimentale](https://music.youtube.com/watch?v=Eoy1Iik9Ens)** — *Alain Souchon*
+2. **[Full Mix Bonus : Nostalgie 80 (Album Complet)](https://music.youtube.com/watch?v=U7Z8Z0DvS2c)** — *Nostalgie 80*
+3. **[Corazon (feat. French Montana & Lil Wayne)](https://music.youtube.com/watch?v=VjMZJZdNnBE)** — *GIMS*
+4. **[La vaguelette](https://music.youtube.com/watch?v=lm3t3myPspk)** — *HOYO-MiX, Cécilia Cara*
+5. **[Désenchantée](https://music.youtube.com/watch?v=z7kVI2W5jGw)** — *Mylène Farmer*
+6. **[Dernière danse](https://music.youtube.com/watch?v=cKE4wJMcAkc)** — *Indila*
+7. **[Et si tu n'existais pas](https://music.youtube.com/watch?v=EJLDd-VOH1U)** — *Joe Dassin*
+8. **[Blind test hits 2020 2026](https://music.youtube.com/watch?v=4wg0BQmCc_Q)** — *Blind test*
+9. **[Le Petit Pêcheur](https://music.youtube.com/watch?v=mOUdsRP41qY)** — *Manon Lisa*
 10. **[Maladie (Gospel)](https://music.youtube.com/watch?v=fIc-gYY3Ydw)** — *Gospelize*
-11. **[I Just Might](https://music.youtube.com/watch?v=luotSpkyCVU)** — *Bruno Mars*
-12. **[Jerusalema (feat. Nomcebo Zikode)](https://music.youtube.com/watch?v=sHatfoYEQo0)** — *Master KG*
-13. **[Full Mix Bonus : Nostalgie 80 (Album Complet)](https://music.youtube.com/watch?v=U7Z8Z0DvS2c)** — *Nostalgie 80*
-14. **[Kitamata](https://music.youtube.com/watch?v=6EXZB0soahg)** — *Fally Ipupa*
-15. **[Full Mix Bonus : Génération 80 (Album Complet)](https://music.youtube.com/watch?v=rXcVvxseBlo)** — *Génération 80*
+11. **[BLIND TEST Spécial MUSIQUES DES ANNÉES 2000 (50 extraits)](https://music.youtube.com/watch?v=BH67JnbNkyA)** — *Les Blind Tests de Léo*
+12. **[melodrama](https://music.youtube.com/watch?v=O2tKlnfrLkY)** — *disiz, Theodora*
+13. **[Est-ce que tu m'aimes ? (Pilule bleue)](https://music.youtube.com/watch?v=ErFyeO-MppU)** — *GIMS*
+14. **[Été avec toi](https://music.youtube.com/watch?v=r_rcHLCzhn4)** — *Adèle Castillon*
+15. **[Clair De Lune](https://music.youtube.com/watch?v=WKU8DJzipW4)** — *Claude Debussy*
 
 ---
 *Mis à jour automatiquement chaque jour via GitHub Actions 🤖*
